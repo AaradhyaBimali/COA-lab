@@ -1,0 +1,13 @@
+# Build output
+*.o
+*.out
+a.out
+binary_arithmetic
+division_unsigned
+division_non_restoring
+division_non_restoring_shift
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
